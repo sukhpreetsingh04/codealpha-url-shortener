@@ -35,6 +35,12 @@ codealpha-url-shortener/
 └── README.md
 ```
 
+### Installing Dependencies
+
+```
+pip install -r requirements.txt
+```
+
 ### Internship
 **Organization:** CodeAlpha  
 **Task:** Task 1 – Simple URL Shortener
